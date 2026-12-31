@@ -18,7 +18,7 @@ HANDOVER_DIR = os.path.join(BASE_DIR, "ban_giao")
 CNN_WEIGHTS = os.path.join(BASE_DIR, "cnn.pt")
 
 # Thay ID file ResNet18_BanGiao_Nguoi4.zip trên Google Drive của bạn vào đây:
-DRIVE_FILE_ID = "DAN_ID_GOOGLE_DRIVE_CUA_BAN_VAO_DAY"
+DRIVE_FILE_ID = "182lKXuInC1479DVd8cBhIfLDH3rSCoW5"
 
 @st.cache_resource
 def load_all_models():
